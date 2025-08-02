@@ -41,12 +41,6 @@ It covers everything from basic queries to advanced techniques like CTEs, window
 - `insights.md`: Summary of learnings and KPIs extracted
 
 ---
-## 🚀 How to Run
-
-Use PostgreSQL or any SQL engine with similar syntax.  
-Each `.sql` file can be run independently after loading the mock schema and data.
-
----
 
 ## 📌 Use Case
 
