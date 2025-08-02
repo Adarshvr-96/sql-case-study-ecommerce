@@ -1,0 +1,111 @@
+customer_id,first_name,last_name,email,city,signup_date
+1,Sarah,King,sarah.king@gmail.com,Gailmouth,2025-03-26
+2,Jordan,Walker,jordan.walker@gmail.com,Port Rachel,2024-10-31
+3,Scott,Brock,scott.brock@hotmail.com,Tracyton,2023-11-27
+4,John,Gutierrez,john.gutierrez@hotmail.com,Johnsonport,2025-06-25
+5,Lisa,Newman,lisa.newman@hotmail.com,North Isaac,2025-04-11
+6,Marcus,Martin,marcus.martin@yahoo.com,Vaughanport,2024-09-15
+7,Jonathon,Becker,jonathon.becker@gmail.com,North Elizabethmouth,2024-10-29
+8,Lawrence,Hutchinson,lawrence.hutchinson@hotmail.com,Karenport,2024-08-07
+9,Deborah,Pena,deborah.pena@hotmail.com,Nathanport,2024-04-21
+10,Jim,Melton,jim.melton@yahoo.com,Savannahton,2023-09-22
+11,Russell,Clark,russell.clark@hotmail.com,Lake Christineport,2025-06-21
+12,Brian,Garcia,brian.garcia@hotmail.com,West Karen,2025-02-15
+13,Traci,Lawrence,traci.lawrence@yahoo.com,Blevinston,2025-02-21
+14,Mary,Thomas,mary.thomas@gmail.com,Brycemouth,2024-02-14
+15,Henry,Gibson,henry.gibson@gmail.com,Cranefort,2023-09-26
+16,Haley,Rios,haley.rios@yahoo.com,Lake Scottberg,2025-01-05
+17,Howard,Herrera,howard.herrera@gmail.com,North Barbara,2024-09-18
+18,Jennifer,Cook,jennifer.cook@hotmail.com,Jasonstad,2024-11-09
+19,Courtney,Oliver,courtney.oliver@gmail.com,East Diane,2023-11-14
+20,Felicia,Haas,felicia.haas@hotmail.com,Ericksonland,2025-01-08
+21,Kathy,Sanchez,kathy.sanchez@hotmail.com,Brookshaven,2024-08-15
+22,John,Yu,john.yu@hotmail.com,New Kyle,2024-10-19
+23,Justin,Rice,justin.rice@gmail.com,Armstrongland,2023-09-27
+24,Samantha,Wolf,samantha.wolf@gmail.com,New Taylormouth,2024-10-30
+25,Dylan,Grant,dylan.grant@gmail.com,Melissashire,2024-04-11
+26,Martin,Turner,martin.turner@yahoo.com,Bobbymouth,2023-11-02
+27,Angela,Baker,angela.baker@hotmail.com,New Crystal,2024-08-25
+28,Hayden,Macias,hayden.macias@yahoo.com,Dawnfort,2025-04-28
+29,George,Myers,george.myers@hotmail.com,Nicoleville,2023-12-22
+30,Daniel,Kim,daniel.kim@hotmail.com,New Robertburgh,2024-05-13
+31,Arthur,Leach,arthur.leach@yahoo.com,Carterland,2023-09-06
+32,Frank,Green,frank.green@hotmail.com,West Brianshire,2024-06-11
+33,Michelle,Garcia,michelle.garcia@yahoo.com,New Amyport,2024-12-22
+34,Samuel,Mcintyre,samuel.mcintyre@gmail.com,Christopherport,2023-11-10
+35,Teresa,Hardy,teresa.hardy@hotmail.com,Dannyfort,2023-09-24
+36,Matthew,Mccarty,matthew.mccarty@yahoo.com,Port Zacharyton,2024-01-23
+37,Mary,Thomas,mary.thomas@yahoo.com,Christineburgh,2024-11-12
+38,Catherine,Henderson,catherine.henderson@gmail.com,Lake Emilyville,2024-07-20
+39,Bianca,Rodriguez,bianca.rodriguez@hotmail.com,Devinhaven,2024-01-15
+40,Maxwell,Baker,maxwell.baker@hotmail.com,New Heathertown,2025-06-06
+41,Stephen,Heath,stephen.heath@hotmail.com,West Jennifer,2023-11-26
+42,Louis,Taylor,louis.taylor@yahoo.com,Jordanfurt,2024-11-17
+43,Linda,Morse,linda.morse@hotmail.com,Catherineton,2023-09-10
+44,Brandon,Marquez,brandon.marquez@hotmail.com,Lake Allisonchester,2024-12-15
+45,Daniel,Edwards,daniel.edwards@gmail.com,Port Autumnburgh,2024-02-09
+46,John,Fry,john.fry@hotmail.com,East Marissaton,2024-01-31
+47,Jane,Davis,jane.davis@yahoo.com,Port Crystal,2025-04-11
+48,Christina,Rollins,christina.rollins@yahoo.com,Samuelshire,2024-05-23
+49,Christopher,Cantrell,christopher.cantrell@hotmail.com,Darrenborough,2025-07-03
+50,Jaime,Calhoun,jaime.calhoun@yahoo.com,Mercertown,2025-05-21
+51,Tammy,Ingram,tammy.ingram@yahoo.com,North Aarontown,2025-05-02
+52,Jill,Page,jill.page@gmail.com,Huffport,2025-01-06
+53,Melissa,Ellis,melissa.ellis@gmail.com,South Juliaport,2025-05-10
+54,Dawn,Sharp,dawn.sharp@gmail.com,Amberburgh,2024-04-25
+55,Peggy,Mcclain,peggy.mcclain@gmail.com,Hudsonstad,2025-02-06
+56,Scott,Wagner,scott.wagner@gmail.com,Castillostad,2025-06-27
+57,Ronald,Kelly,ronald.kelly@hotmail.com,Lake Catherine,2024-12-17
+58,James,Sherman,james.sherman@yahoo.com,North Stevenstad,2024-06-20
+59,Chad,Roberts,chad.roberts@gmail.com,North Timothy,2024-05-25
+60,Ashley,Larson,ashley.larson@gmail.com,Morganport,2024-01-17
+61,Crystal,Lin,crystal.lin@hotmail.com,New Austinchester,2025-05-28
+62,Laura,Trevino,laura.trevino@yahoo.com,Patrickside,2023-10-01
+63,Phillip,Hale,phillip.hale@gmail.com,South Samantha,2024-08-28
+64,Susan,Thomas,susan.thomas@yahoo.com,Garretthaven,2023-09-06
+65,Kimberly,Garcia,kimberly.garcia@yahoo.com,North Keithland,2025-04-21
+66,Wendy,Morgan,wendy.morgan@hotmail.com,Garciashire,2024-10-23
+67,Michael,Galloway,michael.galloway@gmail.com,Port Johnhaven,2025-03-12
+68,Chelsea,Tucker,chelsea.tucker@hotmail.com,Holderfurt,2023-07-28
+69,Sean,Rodriguez,sean.rodriguez@yahoo.com,West Deniseshire,2025-07-09
+70,Lance,Ferguson,lance.ferguson@hotmail.com,Reedfort,2023-10-04
+71,Catherine,Vazquez,catherine.vazquez@yahoo.com,North Michelle,2024-01-14
+72,Louis,Hernandez,louis.hernandez@yahoo.com,Castilloborough,2024-04-25
+73,Shelia,Smith,shelia.smith@yahoo.com,Amberside,2024-07-13
+74,Michael,Espinoza,michael.espinoza@hotmail.com,Amyfurt,2025-04-19
+75,Holly,Richardson,holly.richardson@gmail.com,North Brian,2023-12-03
+76,Austin,Barnes,austin.barnes@hotmail.com,West Jack,2024-10-27
+77,Amber,Tucker,amber.tucker@gmail.com,East Veronicaland,2024-10-22
+78,Tiffany,James,tiffany.james@yahoo.com,Smithbury,2025-03-16
+79,Harold,Reynolds,harold.reynolds@hotmail.com,North Daniellebury,2024-07-20
+80,Sharon,Farmer,sharon.farmer@yahoo.com,Lake Ashleyberg,2025-01-21
+81,Lisa,Lane,lisa.lane@hotmail.com,Lake Christopher,2025-02-11
+82,Marcia,Long,marcia.long@yahoo.com,Brandonview,2025-06-06
+83,Christopher,Hall,christopher.hall@hotmail.com,Nguyenmouth,2025-07-24
+84,Christina,Rowland,christina.rowland@yahoo.com,Kathytown,2024-08-16
+85,Jodi,Lawrence,jodi.lawrence@yahoo.com,Gardnerland,2024-07-18
+86,John,Anderson,john.anderson@gmail.com,Lake Derekberg,2024-10-25
+87,Regina,Garcia,regina.garcia@yahoo.com,Smithberg,2024-06-29
+88,Ashley,Johnson,ashley.johnson@gmail.com,Blankenshipburgh,2024-08-10
+89,Paul,Chapman,paul.chapman@hotmail.com,Beckyville,2025-01-10
+90,Lauren,Grant,lauren.grant@hotmail.com,Johnsonland,2024-02-04
+91,Robert,Ward,robert.ward@hotmail.com,Anthonyside,2025-04-11
+92,Cody,Scott,cody.scott@yahoo.com,South Laurastad,2024-12-10
+93,Michael,Kirby,michael.kirby@yahoo.com,East Margaret,2025-03-17
+94,Abigail,Peterson,abigail.peterson@gmail.com,Goodtown,2024-06-22
+95,Marcus,Hurst,marcus.hurst@gmail.com,Lake Jamesstad,2024-12-16
+96,Jessica,Wilson,jessica.wilson@hotmail.com,North Gina,2023-11-12
+97,Richard,Chavez,richard.chavez@gmail.com,Hallmouth,2025-03-06
+98,Jessica,Bell,jessica.bell@yahoo.com,Luisville,2024-01-12
+99,Daniel,Peterson,daniel.peterson@hotmail.com,Samuelhaven,2024-11-18
+100,Alejandra,Murphy,alejandra.murphy@gmail.com,Warrentown,2025-02-04
+101,Randall,Caldwell,randall.caldwell@hotmail.com,South Michellechester,2025-02-13
+102,Michelle,Holmes,michelle.holmes@yahoo.com,Robertton,2024-03-02
+103,Jennifer,Fox,jennifer.fox@hotmail.com,Aaronstad,2024-12-09
+104,Christopher,Morris,christopher.morris@yahoo.com,Schmidtton,2023-09-19
+105,Jessica,Guerrero,jessica.guerrero@hotmail.com,Cannontown,2025-03-20
+106,Megan,Williams,megan.williams@yahoo.com,New Margarettown,2023-09-13
+107,Janet,Smith,janet.smith@hotmail.com,East Debra,2024-12-05
+108,Michael,Rodriguez,michael.rodriguez@gmail.com,Annetteville,2023-09-07
+109,Samantha,Jimenez,samantha.jimenez@yahoo.com,East Bryanville,2024-12-12
+110,Judy,Gibson,judy.gibson@yahoo.com,Loweryborough,2024-10-20
